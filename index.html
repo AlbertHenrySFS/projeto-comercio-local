@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bolo da tia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Bolo da tia</h1>
+</header>
+<main>
+<section class="sobre">
+    <h2>sobre nós</h2>
+    <p>produzimos bolos artesanais com muito carinho</p>
+</section>
+<section class="produtos">
+    <h2>produtos</h2>
+
+    <div class="produto">
+        <h3>bolo de chocolate</h3>
+        <p>R$ 16</p>
+        <button onclick="alterarQtd(0, -1)">-</button>
+        <span id="qtd0">0</span>
+        <button onclick="alterarQtd(0, 1)">+</button>
+    </div>
+    <div class="produto">
+        <h3>bolo de cenoura</h3>
+        <p>R$ 14</p>
+        <button onclick="alterarQtd(1, -1)">-</button>
+        <span id="qtd1">0</span>
+        <button onclick="alterarQtd(1, 1)">+</button>
+    </div>
+    <div class="produto">
+        <h3>bolo de ninho</h3>
+        <p>R$ 20</p>
+        <button onclick="alterarQtd(2, -1)">-</button>
+        <span id="qtd2">0</span>
+        <button onclick="alterarQtd(2, 1)">+</button>
+
+</section>    
+</main>
+<footer>
+    <h3>total: R$ <span id="total">0</span></h3>
+</footer>
+<script src= "script.js"></script>
+    
+</body>
+</html>
